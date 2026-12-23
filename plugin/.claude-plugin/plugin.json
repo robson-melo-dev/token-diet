@@ -1,0 +1,13 @@
+{
+  "name": "token-diet",
+  "version": "0.1.0",
+  "description": "Stop tool output from eating your context window: blocks wasteful Bash/Read calls (cat on huge files, ls -R, noisy test runs) and tells Claude the cheaper command.",
+  "author": {
+    "name": "Robson Melo de Souza",
+    "url": "https://github.com/robson-melo-dev"
+  },
+  "homepage": "https://github.com/robson-melo-dev/token-diet",
+  "repository": "https://github.com/robson-melo-dev/token-diet",
+  "license": "MIT",
+  "keywords": ["tokens", "context", "cost", "hooks", "productivity"]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "token-diet",
+  "version": "0.1.0",
+  "description": "Stop tool output from eating your Claude Code context window. Guard hooks + transcript audit + reproducible benchmark.",
+  "type": "module",
+  "bin": {
+    "token-diet": "cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bench": "node cli.mjs bench",
+    "audit": "node cli.mjs audit"
+  },
+  "files": ["cli.mjs", "lib", "bench", "plugin"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["claude-code", "tokens", "context-window", "hooks", "llm", "cost"],
+  "author": "Robson Melo de Souza (https://github.com/robson-melo-dev)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robson-melo-dev/token-diet.git"
+  }
+}
